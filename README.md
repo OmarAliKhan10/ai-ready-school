@@ -1,16 +1,25 @@
-# React + Vite
+# AI Ready School – Homepage Redesign
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🔍 UX Audit (Step 1)
 
-Currently, two official plugins are available:
+- The navigation contains too many options, which creates **decision fatigue** and makes it difficult for users to identify a clear starting point.
+- The hero section does not clearly communicate the product’s core value, making it hard for users to quickly understand what the platform offers.
+- Product information is presented in long, text-heavy sections, reducing **scannability** and slowing down user comprehension.
+- There is a lack of strong visual hierarchy, causing important elements like CTAs to not stand out effectively.
+- Limited trust signals (such as testimonials or logos), which can reduce confidence for first-time visitors.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📝 Summary
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Prioritized simplifying navigation and improving clarity of the hero section to communicate value quickly.
+- Focused on restructuring product information into a clean, card-based layout for better readability.
+- Added trust elements and a clear CTA section to improve user confidence and conversion.
+- With more time, I would enhance responsiveness further, add real-world data (logos/case studies), and introduce subtle micro-interactions.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Tech Stack
+
+- React.js  
+- CSS  
