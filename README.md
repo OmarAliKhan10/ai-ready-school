@@ -1,5 +1,9 @@
 # AI Ready School – Homepage Redesign
 
+## 🌐 Live Demo
+
+🚀 [Click here to view the live project](https://ai-ready-school-delta.vercel.app)
+
 ## 🔍 UX Audit (Step 1)
 
 - The navigation contains too many options, which creates **decision fatigue** and makes it difficult for users to identify a clear starting point.
