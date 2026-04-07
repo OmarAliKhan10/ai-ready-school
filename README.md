@@ -10,6 +10,7 @@
 - The hero section does not clearly communicate the product’s core value, making it hard for users to quickly understand what the platform offers.
 - Product information is presented in long, text-heavy sections, reducing **scannability** and slowing down user comprehension.
 - There is a lack of strong visual hierarchy, causing important elements like CTAs to not stand out effectively.
+- Ensured the layout is responsive and works smoothly across desktop and mobile devices.
 - Limited trust signals (such as testimonials or logos), which can reduce confidence for first-time visitors.
 
 ---
